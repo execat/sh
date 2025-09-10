@@ -1,0 +1,2 @@
+# sh
+Portable shell configuration
